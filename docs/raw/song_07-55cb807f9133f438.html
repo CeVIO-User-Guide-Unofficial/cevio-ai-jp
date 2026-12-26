@@ -1,0 +1,214 @@
+<!doctype html>
+<html>
+<head>
+   <meta charset="utf-8"/>
+   <title>CeVIO AI ユーザーズガイド ┃ 歌声の調整②（調整画面）</title>
+   <link rel="stylesheet" href="../../css/style.css">
+</head>
+
+<body>
+    <!-- ▼ヘッダー▼ -->
+    <div class="header">
+  <img src="http://cevio.jp/guide/cevio_ai/image/header_image_title.png">
+</div>   <!-- ▲ヘッダー▲ -->
+   
+   <main class="main">
+
+   <!-- ▼ナビゲーションメニュー▼ -->
+    <!-- ▼ナビゲーションメニュー▼ -->
+    <nav class="left_nav">
+    <br/>
+    <a href="https://cevio.jp/guide/cevio_ai/">最新情報</a>
+    <input id="nav01" type="checkbox" name="navinput">
+     <p class="title"><label class="listnav01" for="nav01">はじめに</label></p>
+     <p class="box box01">
+      <a href="https://cevio.jp/guide/cevio_ai/firstguide/system_requirements/">動作環境</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/firstguide/install/">インストールと認証</a>
+     </p>
+    </input>
+    <input id="nav02" type="checkbox" name="navinput">
+     <p class="title"><label class="listnav02" for="nav02">基本操作</label></p>
+     <p class="box box02">
+      <a href="https://cevio.jp/guide/cevio_ai/operation/">各部の名前</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/menu/">メニュー</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/transport/">トランスポート</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/infopanel/">インフォパネル</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/trackhead/">トラックヘッダ</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/edittool/">編集ツール（ソング）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/adjusttool/">調整ツール（ソング）</a>
+     </p>
+    </input>
+    <input id="nav03" type="checkbox" name="navinput">
+     <p class="title"><label class="listnav03" for="nav03">トークトラックの操作</label></p>
+     <p class="box box03">
+      <a href="https://cevio.jp/guide/cevio_ai/tutorial_talk/">はじめてのトーク作成</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/">トークトラックの説明</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_01/">セリフの入力と編集</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/longsentence/">文のまとめ入力</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_02/">発声タイミングの調整</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_05/">セリフの表情設定</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/phoneme/">音素グラフ（日本語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/phoneme_english/">音素グラフ（英語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_06/">単語登録と辞書の管理（日本語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_01_english/">単語登録と発音記号（英語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/phrasececlip/">セリフクリップ</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/search/">セリフの検索</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_04/">セリフのインポート</a>
+      </p>
+    </input>
+    <input id="nav04" type="checkbox" name="navinput">
+     <p class="title"><label class="listnav04" for="nav04">ソングトラックの操作</label></p>
+     <p class="box box04">
+      <a href="https://cevio.jp/guide/cevio_ai/tutorial_song/">はじめてのソング作成</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/">ソングトラックの説明</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/songtrack/">テンポ／拍子／調号／強弱</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_02/">音符の入力と編集</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_04/">歌詞の入力（日本語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_04english/">歌詞の入力（英語）</a><br>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_03/">音符のプロパティ</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_05/">歌声の調整①（編集ツール）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_07/">歌声の調整②（調整画面）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_06/">歌声の調整③（声質ほか）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/fileimport/">MIDI／MusicXML</a>
+     </p>
+    </input>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/audio/">オーディオトラックの操作</a></p>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/option/">オプション</a></p>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/shortcutkey/">ショートカットキー</a></p>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/interface/">外部連携インターフェイス</a></p>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/faq/">よくある質問／既知の問題</a></p>
+    </nav>
+<!-- ▲ナビゲーションメニュー▲ -->   <!-- ▲ナビゲーションメニュー▲ -->
+
+     <div class="window">
+   <!-- ▼コンテンツ要素▼ -->
+    <div class="content">
+<h1>歌声の調整②（調整画面）</h1>
+<br/>
+<div class="main_text">
+
+調整画面では、歌声の発声タイミングやボリューム、ピッチなどのパラメータ（値）を細かく調整することができます。<br/>
+<br/>
+<div><img src='../../image/ope_04a_w.png' border='0'/></div>
+<br/>
+<b><font color='#000000'>調整値の重ね表示</font></b><br/>
+ツールバーの調整ツールの丸いボタンで調整項目を選択すると、調整画面が表示されます。<br/>
+「TMG」などの文字部分をクリックすると、そのパラメータを重ねて表示することができます。<br/>
+※重ね表示中の調整項目に切り替えたときは、重ね表示が維持されます。<br/>
+<br/>
+<div><img src='../../image/st05_20.png' border='0'/></div>
+<br/>
+<b><font color='#000000'>数値表示</font></b><br/>
+オプションの「ソング設定」の「調整画面の数値表示」で、パラメータにマウスカーソルを重ねたときの数値表示の形式が選べます。初期設定は現在値のみの表示ですが、「現在値＋差分」や「差分のみ」、非表示にすることもできます。<br/>
+<br/>
+<b><font color='#000000'>音声波形の表示</font></b><br/>
+調整画面右上の補助ボタンで（または「ソング」メニューの「その他の表示」や右クリックメニューの「表示」から）オン／オフを切り替えられます。<br/>
+表示中はCPUやメモリの負荷が高まるため、動作が重い場合やバッテリー駆動中はオフがおすすめです。<br/>
+※ボリューム調整画面で「声の元になる声帯振動の大きさ」を調整して、音声波形で聴感音量を確認することができます。<br/>
+<div><img src='../../image/st05_waveform.png' border='0'/></div>
+
+<h2>タイミング調整</h2>
+発声のタイミングを調整することができます。<br/>
+タイミングを調整すると、変化に合わせてピッチやボリューム、ビブラートが自動的に再計算されるため、最初にタイミングを調整してから他の項目を調整していくと効率的です。<br/>
+<div><img src='../../image/st05_01_w.png' border='0'/></div>
+<br/>
+<b><font color='#000000'>音符単位／音素単位の調整</font></b><br/>
+ペンツールを選んで、ピアノロール下段の黒帯の部分でラインをドラッグすると音符単位でタイミングを調整できます。<br/>
+タイミングを早めたいときには前へ、遅らせたいときは後ろへラインを移動します。<br/>
+<div><img border="0" src="../../image/V8.4_timing_adjust.png"></div>
+<br/>
+黒帯の上側でラインをドラッグすると、子音や母音の音素単位で長さを調整することができます。<br/>
+<div><img border="0" src="../../image/V8.4_timing_adjust2.png"></div>
+<br/>
+<b><font color='#000000'>タイミングの平行移動</font></b><br/>
+タイミング調整画面で範囲選択後、ペンツール（または選択ツールで[Ctrl]キー押下）でドラッグすると、選択範囲のタイミングをまとめて平行移動できます。<br/>
+<div><img border="0" src="../../image/V9.1.x_timing_parallel_shift2.png"></div>
+※平行移動や音符単位／音素単位の調整で、影響範囲にあるピッチ等の調整値は自動補正されます。<br/>
+　（まとめ選択時、または「自動まとめ選択」オンのとき。）<br/>
+<br/>
+<b><font color='#000000'>母音のタイミング補正</font></b><br/>
+タイミング調整画面で範囲選択後、画面右上の補助ボタンで（または調整画面や楽譜編集画面で範囲選択後の右クリックメニューから）母音のタイミングを音符の先頭に自動調整することができます。<br/>
+※ピッチ等の調整値の自動補正は行われません。使用するのは調整の初期段階がおすすめです。<br/>
+※機械的な補正により本来の良さが失われる可能性もあります。補助的にお使いください。<br/>
+<br/>
+<b><font color='#000000'>状態ライン</font></b><br/>
+本来タイミングは、歌詞の音素（「ド」なら「d」や「o」）ごとに、音素の始まりを示す1本の赤紫色の<font color='#000000'><b>音素ライン</b></font>と、音素の中での音の変化を示す4本の薄紫色の<font color='#000000'><b>状態ライン</b></font>の5本のラインで構成されています。<br/>
+[Ctrl+I]キーや、「ソング」メニューの「ライン表示」の「タイミングの状態ライン」をオンにすると、この状態ラインを表示することができます。[Alt]キー押下中、一時的な表示切替も可能です。※通常は非表示で問題ありません。<br/>
+<div><img src='../../image/st05_06.png' border='0'/></div>
+<br/>
+状態ライン表示中は黒帯の上側で、状態ライン1本ずつ調整することが可能です。<br/>
+<div><img src='../../image/st05_07.png' border='0'/></div>
+<br/>
+状態ライン表示中に黒帯の部分でドラッグすると音素単位で調整でき、状態ラインは自動調整されます。<br/>
+<div><img src='../../image/st05_22.png' border='0'/></div>
+
+<blockquote style='margin:0 0 0 40px;border:none;padding:0px'>
+<div class="box30">
+<div class="box-title">パラメータの変化について</div>
+<p>
+『CeVIO AI』では楽譜全体から歌い方を計算するため、音符の追加や削除、音符長や音階、歌詞の変更、テンポや拍子、調号などの編集を行うと、楽譜の各所でタイミングやピッチ等のパラメータは変化します。<br/>
+タイミング調整値は元の値に対する相対値のため、パラメータが変化すると調整値も変化します。このときタイミングの各ラインで隣のラインをまたいだラインはリセットされます。<br/>
+（タイミング以外のピッチ等の調整値は絶対値です。）<br/>
+</p>
+</div>
+</blockquote>
+
+<h2>ボリューム調整</h2>
+声の大きさ（声の元になる声帯振動の大きさ）を調整することができます。<br/>
+ボリュームは<a href='https://sites.google.com/site/ceviouserguides/songtrack/songtrack'>強弱記号</a>で強めたり弱めたりすることもできます。<br/>
+<div><img src='../../image/st05_03_w.png' border='0'/></div>
+<br/>
+ペンツールを選んで、マウスをドラッグするとボリュームを描くことができます。<br/>
+ボリュームの単位はdB（デシベル）です。<br/>
+<div><img src='../../image/st05_12.png' border='0'/></div>
+
+<h2>ピッチ調整</h2>
+声の高さを調整することができます。ビブラートを含まない基本ピッチで調整します。<br/>
+ピッチ調整画面にビブラートを重ねると、ビブラート付きピッチも重ね表示します。<br/>
+また、ピッチ調整画面以外にピッチを重ねたときは、常にビブラート付きピッチで表示されます。<br/>
+<div><img src='../../image/st05_02_w.png' border='0'/></div>
+<br/>
+ペンツールを選んで、マウスをドラッグするとピッチを描くことができます。<br/>
+ピッチの単位はHz（ヘルツ）です。<br/>
+数値表示の差分（カッコ内）の単位はCent（セント）で、+100Centで半音上を表します。<br/>
+<div><img src='../../image/st05_11.png' border='0'/></div>
+
+<h2>ビブラート調整</h2>
+歌声のビブラートを調整することができます。ピアノロールの上側で振幅(AMP)、下側で周期(FRQ)を調整します。<br/>
+ビブラート調整画面では、ビブラート付きピッチが自動的に重ね表示されます。<br/>
+振幅パラメータをペンや消しゴムで調整すると、周期も自動的に補完されます（逆も同様）。<br/>
+<div><img src='../../image/st05_vib_w.png' border='0'/></div>
+<br/>
+ペンツールを選んで、AMPエリアでマウスをドラッグするとビブラートの振幅を描くことができます。<br/>
+振幅の単位はCent（セント）で、100Centで上下半音ずつの振れ幅を表します。<br/>
+選択ツールで範囲を指定して値を上下にドラッグすると、範囲内の値をそのまま上下に移動することができます。<br/>
+<div><img src='../../image/st05_13.png' border='0'/></div>
+<br/>
+ペンツールを選んで、FRQエリアでマウスをドラッグするとビブラートの周期を描くことができます。<br/>
+周期の単位はHz（ヘルツ）で、1秒間の揺れの回数を表します。<br/>
+選択ツールで範囲を指定して値を上下にドラッグすると、範囲内の値をそのまま上下に移動することができます。<br/>
+<div><img src='../../image/st05_14.png' border='0'/></div>
+<br/>
+<b><font color='#000000'>元の値を削除</font></b><br/>
+ビブラート調整画面で範囲指定後、右クリックメニューの「元の値を削除」やショートカットキー[Shift+Delete]で、選択範囲のビブラートの振幅と周期を簡単に削除（無効化）できます。<br/>
+ビブラート無効の部分は、ピッチ調整画面でビブラートも含めたラインを描くことができます。<br/>
+<br/>
+<b><font color='#000000'>ビブラート無効</font></b><br/>
+調整画面右上の補助ボタンで（または「ソング」メニューや右クリックメニューの「調整モード」から）、選択中のトラックのビブラートの振幅と周期をすべて無効化することもできます。<br/>
+<div><img src='../../image/st05_vibrato_off.png' border='0'/></div>
+</p>
+</div>
+
+</div>
+</div>
+   <!-- ▲コンテンツ要素▲ -->
+  </div>
+  </main>
+    
+</body>
+
+ <!-- ▼フッター▼ -->
+  <div class="footer">
+ <p>Copyright © CeVIO All rights reserved.</p>
+</div>
+ <!-- ▲フッター▲ -->

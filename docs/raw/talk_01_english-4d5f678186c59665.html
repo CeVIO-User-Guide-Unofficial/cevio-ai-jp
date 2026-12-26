@@ -1,0 +1,324 @@
+<!doctype html>
+<html>
+<head>
+   <meta charset="utf-8"/>
+   <title>CeVIO AI ユーザーズガイド ┃ 単語の登録と発音記号（英語トークボイス）</title>
+   <link rel="stylesheet" href="../../css/style.css">
+</head>
+
+<body>
+    <!-- ▼ヘッダー▼ -->
+    <div class="header">
+  <img src="http://cevio.jp/guide/cevio_ai/image/header_image_title.png">
+</div>   <!-- ▲ヘッダー▲ -->
+   
+   <main class="main">
+
+   <!-- ▼ナビゲーションメニュー▼ -->
+    <!-- ▼ナビゲーションメニュー▼ -->
+    <nav class="left_nav">
+    <br/>
+    <a href="https://cevio.jp/guide/cevio_ai/">最新情報</a>
+    <input id="nav01" type="checkbox" name="navinput">
+     <p class="title"><label class="listnav01" for="nav01">はじめに</label></p>
+     <p class="box box01">
+      <a href="https://cevio.jp/guide/cevio_ai/firstguide/system_requirements/">動作環境</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/firstguide/install/">インストールと認証</a>
+     </p>
+    </input>
+    <input id="nav02" type="checkbox" name="navinput">
+     <p class="title"><label class="listnav02" for="nav02">基本操作</label></p>
+     <p class="box box02">
+      <a href="https://cevio.jp/guide/cevio_ai/operation/">各部の名前</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/menu/">メニュー</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/transport/">トランスポート</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/infopanel/">インフォパネル</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/trackhead/">トラックヘッダ</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/edittool/">編集ツール（ソング）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/adjusttool/">調整ツール（ソング）</a>
+     </p>
+    </input>
+    <input id="nav03" type="checkbox" name="navinput">
+     <p class="title"><label class="listnav03" for="nav03">トークトラックの操作</label></p>
+     <p class="box box03">
+      <a href="https://cevio.jp/guide/cevio_ai/tutorial_talk/">はじめてのトーク作成</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/">トークトラックの説明</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_01/">セリフの入力と編集</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/longsentence/">文のまとめ入力</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_02/">発声タイミングの調整</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_05/">セリフの表情設定</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/phoneme/">音素グラフ（日本語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/phoneme_english/">音素グラフ（英語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_06/">単語登録と辞書の管理（日本語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_01_english/">単語登録と発音記号（英語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/phrasececlip/">セリフクリップ</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/search/">セリフの検索</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_04/">セリフのインポート</a>
+      </p>
+    </input>
+    <input id="nav04" type="checkbox" name="navinput">
+     <p class="title"><label class="listnav04" for="nav04">ソングトラックの操作</label></p>
+     <p class="box box04">
+      <a href="https://cevio.jp/guide/cevio_ai/tutorial_song/">はじめてのソング作成</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/">ソングトラックの説明</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/songtrack/">テンポ／拍子／調号／強弱</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_02/">音符の入力と編集</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_04/">歌詞の入力（日本語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_04english/">歌詞の入力（英語）</a><br>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_03/">音符のプロパティ</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_05/">歌声の調整①（編集ツール）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_07/">歌声の調整②（調整画面）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_06/">歌声の調整③（声質ほか）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/fileimport/">MIDI／MusicXML</a>
+     </p>
+    </input>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/audio/">オーディオトラックの操作</a></p>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/option/">オプション</a></p>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/shortcutkey/">ショートカットキー</a></p>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/interface/">外部連携インターフェイス</a></p>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/faq/">よくある質問／既知の問題</a></p>
+    </nav>
+<!-- ▲ナビゲーションメニュー▲ -->   <!-- ▲ナビゲーションメニュー▲ -->
+
+     <div class="window">
+   <!-- ▼コンテンツ要素▼ -->
+    <div class="content">
+<h1>単語の登録と発音記号（英語ボイス）</h1>
+<br/>
+<div class="main_text">
+トークトラックで通常は読み上げできない難しい人名や地名を、単語登録することで正しく発音することができます。<br/>
+
+<h2>単語の登録</h2>
+「トーク」メニュー、セリフリストやセリフ入力中の右クリックから「単語の登録」を選びます。<br/>
+（複数言語のボイスを使用中のときは、セリフリストで英語トークボイスを選択中。）<br/>
+セリフリストの場合は選択行を、セリフ入力中の場合は選択範囲を「表記」に反映して呼び出せます。<br/>
+<br/>
+<div><img src='../../image/menu_11_e.png' border='0'/></div>
+<br/>
+<blockquote style='margin:0px 0px 0px 40px;padding:0px;border:currentcolor'>
+<b><font color='#000000'>表記</font></b><br/>
+登録する単語の表記を半角アルファベットで入力します（最大100文字）。<br/>
+<br/>
+<b><font color='#000000'>読み</font></b><br/>
+登録する単語の読みを発音記号で入力します（最大100文字）。<br/>
+音節（シラブル）の区切りは半角縦棒「|」，音節内の音素の区切りはコンマ「,」で表します。<br/>
+母音の後ろにはストレス（アクセント）を表す数字を付けます（省略すると0）。<br/>
+0:ストレス無し 1:プライマリストレス 2:セカンダリストレス<br/>
+<br/>
+<b><font color='#000000'>続けて登録する</font></b><br/>
+オンのとき「登録」ボタンを押すと次の単語の登録に移ります。オフのときは登録を終了します。<br/>
+</blockquote>
+
+<h2>ユーザー辞書の管理</h2>
+「トーク」メニューの「辞書の管理」を選ぶと、登録した単語の編集や削除ができます。<br/>
+列タイトル（表記／読み）をクリックすると、一時的に並び替えられます。<br/>
+<br/>
+<div><img src='../../image/menu_09_e.png' border='0'/></div>
+<br/>
+<blockquote style='margin:0px 0px 0px 40px;padding:0px;border:currentcolor'>
+<b><font color='#000000'>単語の編集と削除</font></b><br/>
+単語をダブルクリックすると、その単語を編集できます。<br/>
+右クリックのメニューから、選択単語の編集または削除を行うことができます。<br/>
+[Delete]キーで選択単語の削除、[Enter]キーで選択単語の編集を行うことも可能です。<br/>
+[Ctrl]キーまたは[Shift]キーを押しながら左クリックで複数選択、[Ctrl+A]で全選択でき、それらをまとめて削除することもできます。<br/>
+<br/>
+<b><font color='#000000'>単語の検索</font></b><br/>
+表記または読みと部分一致する単語を絞り込んで表示できます。<br/>
+複数語句をスペース区切りで入力するとOR検索になります。ワイルドカード（「*」と「?」）も使用可能です。たとえば、「Sasara」を「Sa*」や「?a?ara」で探すことなどができます。<br/>
+</blockquote>
+<br/>
+※単語登録したユーザー辞書を別のPCに移したいときは、<a href='https://cevio.jp/guide/cevio_ai/faq/'>よくある質問</a>をご覧ください。<br/>
+
+<h2>発音記号一覧</h2>
+単語登録や<a href='../talk_01/'>ルビ入力</a>には、以下の発音記号が使用可能です。<br/>
+<br/>
+<table border="1" bordercolor="#999999" cellpadding="2" cellspacing="0" style="border-collapse:collapse">
+<tbody>
+<tr height="18">
+<td bgcolor="#CCCCCC" style="border-top-style:none;border-left-style:none;width:60px;height:15px">発音記号<br>
+<td bgcolor="#CCCCCC" style="border-top-style:none;border-left-style:none;width:360px;height:15px">備考</td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>aa</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の ɑ, a</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>ae</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の æ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>ax</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の ə</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>axr</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の ər</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>ah</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の ʌ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>ao</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の ɔ, o</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>aw </font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>PA記号の ɑʊ, aʊ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>ay</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の ɑɪ, aɪ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>b</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の b</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>ch</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の tʃ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>d</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の d</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>dh</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の ð</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>eh</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の e，ɛ，ɜ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>ey</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の eɪ，ɛɪ，ɜɪ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>f</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の f</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>g</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の g</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>hh</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の h</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>ih</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の ɪ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>iy</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の i</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>jh</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の dʒ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>k</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の k</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>l</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の l</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>m</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の m</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>n</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の n</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>ng</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の ŋ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>ow</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の ɔʊ，oʊ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>oy</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の ɔɪ, oɪ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>p</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の p</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>r</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の r</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>s</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の s</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>sh</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の ʃ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>t</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の t</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>th</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の θ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>uh</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の ʊ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>uw</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の u</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>v</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の v</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>w</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の w</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>y</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の j</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>z</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の z</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>zh</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の ʒ</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>tt</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の t がフラッピングした音（better, little等）</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="width:60px;height:15px"><font>dd</font></td>
+<td bgcolor="#FFFFFF" style="width:240px;height:15px"><font>IPA記号の d がフラッピングした音（middle等）</font></td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+   <!-- ▲コンテンツ要素▲ -->
+  </div>
+  </main>
+    
+</body>
+
+ <!-- ▼フッター▼ -->
+  <div class="footer">
+ <p>Copyright © CeVIO All rights reserved.</p>
+</div>
+ <!-- ▲フッター▲ -->

@@ -1,0 +1,505 @@
+<!doctype html>
+<html>
+<head>
+   <meta charset="utf-8"/>
+   <title>CeVIO AI ユーザーズガイド ┃ COMコンポーネントとして利用</title>
+   <link rel="stylesheet" href="../../css/style.css">
+</head>
+
+<body>
+    <!-- ▼ヘッダー▼ -->
+    <div class="header">
+  <img src="http://cevio.jp/guide/cevio_ai/image/header_image_title.png">
+</div>   <!-- ▲ヘッダー▲ -->
+   
+   <main class="main">
+
+   <!-- ▼ナビゲーションメニュー▼ -->
+    <!-- ▼ナビゲーションメニュー▼ -->
+    <nav class="left_nav">
+    <br/>
+    <a href="https://cevio.jp/guide/cevio_ai/">最新情報</a>
+    <input id="nav01" type="checkbox" name="navinput">
+     <p class="title"><label class="listnav01" for="nav01">はじめに</label></p>
+     <p class="box box01">
+      <a href="https://cevio.jp/guide/cevio_ai/firstguide/system_requirements/">動作環境</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/firstguide/install/">インストールと認証</a>
+     </p>
+    </input>
+    <input id="nav02" type="checkbox" name="navinput">
+     <p class="title"><label class="listnav02" for="nav02">基本操作</label></p>
+     <p class="box box02">
+      <a href="https://cevio.jp/guide/cevio_ai/operation/">各部の名前</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/menu/">メニュー</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/transport/">トランスポート</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/infopanel/">インフォパネル</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/trackhead/">トラックヘッダ</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/edittool/">編集ツール（ソング）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/operation/adjusttool/">調整ツール（ソング）</a>
+     </p>
+    </input>
+    <input id="nav03" type="checkbox" name="navinput">
+     <p class="title"><label class="listnav03" for="nav03">トークトラックの操作</label></p>
+     <p class="box box03">
+      <a href="https://cevio.jp/guide/cevio_ai/tutorial_talk/">はじめてのトーク作成</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/">トークトラックの説明</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_01/">セリフの入力と編集</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/longsentence/">文のまとめ入力</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_02/">発声タイミングの調整</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_05/">セリフの表情設定</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/phoneme/">音素グラフ（日本語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/phoneme_english/">音素グラフ（英語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_06/">単語登録と辞書の管理（日本語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_01_english/">単語登録と発音記号（英語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/phrasececlip/">セリフクリップ</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/search/">セリフの検索</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/talktrack/talk_04/">セリフのインポート</a>
+      </p>
+    </input>
+    <input id="nav04" type="checkbox" name="navinput">
+     <p class="title"><label class="listnav04" for="nav04">ソングトラックの操作</label></p>
+     <p class="box box04">
+      <a href="https://cevio.jp/guide/cevio_ai/tutorial_song/">はじめてのソング作成</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/">ソングトラックの説明</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/songtrack/">テンポ／拍子／調号／強弱</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_02/">音符の入力と編集</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_04/">歌詞の入力（日本語）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_04english/">歌詞の入力（英語）</a><br>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_03/">音符のプロパティ</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_05/">歌声の調整①（編集ツール）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_07/">歌声の調整②（調整画面）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/song_06/">歌声の調整③（声質ほか）</a><br/>
+      <a href="https://cevio.jp/guide/cevio_ai/songtrack/fileimport/">MIDI／MusicXML</a>
+     </p>
+    </input>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/audio/">オーディオトラックの操作</a></p>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/option/">オプション</a></p>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/shortcutkey/">ショートカットキー</a></p>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/interface/">外部連携インターフェイス</a></p>
+    <p class="title"><a href="https://cevio.jp/guide/cevio_ai/faq/">よくある質問／既知の問題</a></p>
+    </nav>
+<!-- ▲ナビゲーションメニュー▲ -->   <!-- ▲ナビゲーションメニュー▲ -->
+
+     <div class="window">
+   <!-- ▼コンテンツ要素▼ -->
+    <div class="content">
+<h1>COMコンポーネントとして利用</h1>
+<br/>
+<div class="main_text">
+C++やVBScriptなどによるプログラム向けインターフェイスです。</br>
+専用APIで感情やコンディションを細かく制御することが可能です。</br>
+
+<h2>API仕様</h2>
+<div class="box30" style='width:680px;'>
+<div class="box-title">COM連携API仕様</div>
+<p>
+<blockquote style='margin:0;border:none;padding:0 10px;'>
+<font color="#008000">// トーク機能を提供します。</font><br/>
+interface ITalker2V40<br/>
+{<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 40px;border:none;padding:0 10px;'>
+uint Volume { get; set; }<br/>
+<font color="#008000">// 音の大きさ（0～100）を取得または設定します。</font><br/>
+<br/>
+uint Speed { get; set; }<br/>
+<font color="#008000">// 話す速さ（0～100）を取得または設定します。</font><br/>
+<br/>
+uint Tone { get; set; }<br/>
+<font color="#008000">// 音の高さ（0～100）を取得または設定します。</font><br/>
+<br/>
+uint ToneScale { get; set; }<br/>
+<font color="#008000">// 抑揚（0～100）を取得または設定します。</font><br/>
+<br/>
+uint Alpha { get; set; }<br/>
+<font color="#008000">// 声質（0～100）を取得または設定します。</font><br/>
+<br/>
+ITalkerComponentArray2 Components { get; }<br/>
+<font color="#008000">// 現在のキャストの感情パラメータマップを取得します。</font><br/>
+<font color="#008000">// 備考：</font><br/>
+<font color="#008000">// 　内容はCastによって変化します。</font><br/>
+<font color="#008000">// 　例1『さとうささら』→ "普通", "元気", "怒り", "哀しみ"</font><br/>
+<font color="#008000">// 　例2『小春六花』→ "嬉しい", "普通", "怒り", "哀しみ", "落ち着き"</font><br/>
+<font color="#008000">// 注意点：</font><br/>
+<font color="#008000">// 　型は、Visual C++環境でスマートポインタを利用する場合、下記に置き換えられます。</font><br/>
+<font color="#008000">// 　ITalkerComponentArray2Ptr</font><br/>
+<br/>
+string Cast { get; set; }<br/>
+<font color="#008000">// キャストを取得または設定します。</font><br/>
+<br/>
+IStringArray AvailableCasts { get; }<br/>
+<font color="#008000">// 利用可能なキャスト名を取得します。</font><br/>
+<font color="#008000">// 備考：</font><br/>
+<font color="#008000">// 　キャストの取り揃えは、インストールされている音源によります。</font><br/>
+<font color="#008000">// 注意点：</font><br/>
+<font color="#008000">// 　型は、Visual C++環境でスマートポインタを利用する場合、下記に置き換えられます。</font><br/>
+<font color="#008000">// 　IStringArray2Ptr</font><br/>
+<br/>
+ISpeakingState2 Speak(string text);<br/>
+<font color="#008000">// 指定したセリフの再生を開始します。</font><br/>
+<font color="#008000">// 引数：</font><br/>
+<font color="#008000">// 　text - セリフ。</font><br/>
+<font color="#008000">// 戻り値：</font><br/>
+<font color="#008000">// 　再生状態を表すオブジェクト。</font><br/>
+<font color="#008000">// 備考：</font><br/>
+<font color="#008000">// 　再生終了を待たずに処理が戻ります。</font><br/>
+<font color="#008000">// 　再生終了を待つには戻り値（ISpeakingState2）のWaitを呼び出します。</font><br/>
+<font color="#008000">// 注意点：</font><br/>
+<font color="#008000">// 　型は、Visual C++環境でスマートポインタを利用する場合、下記に置き換えられます。</font><br/>
+<font color="#008000">// 　ISpeakingState2Ptr</font><br/>
+<br/>
+bool Stop();<br/>
+<font color="#008000">// 再生を停止します。</font><br/>
+<font color="#008000">// 戻り値：</font><br/>
+<font color="#008000">// 　成功した場合はtrue。それ以外の場合はfalse。</font><br/>
+<br/>
+double GetTextDuration(string text);<br/>
+<font color="#008000">// 指定したセリフの長さを取得します。</font><br/>
+<font color="#008000">// 引数：</font><br/>
+<font color="#008000">// 　text - セリフ。</font><br/>
+<font color="#008000">// 戻り値：</font><br/>
+<font color="#008000">// 　長さ。単位は秒。</font><br/>
+<br/>
+IPhonemeDataArray2 GetPhonemes(string text);<br/>
+<font color="#008000">// 指定したセリフの音素単位のデータを取得します。</font><br/>
+<font color="#008000">// 引数：</font><br/>
+<font color="#008000">// 　text - セリフ。</font><br/>
+<font color="#008000">// 戻り値：</font><br/>
+<font color="#008000">// 　音素単位のデータ。</font><br/>
+<font color="#008000">// 備考：</font><br/>
+<font color="#008000">// 　リップシンク等に利用できます。</font><br/>
+<font color="#008000">// 注意点：</font><br/>
+<font color="#008000">// 　型は、Visual C++環境でスマートポインタを利用する場合、下記に置き換えられます。</font><br/>
+<font color="#008000">// 　IPhonemeDataArray2Ptr</font><br/>
+<br/>
+bool OutputWaveToFile(string text, string path);<br/>
+<font color="#008000">// 指定したセリフをWAVファイルとして出力します。</font><br/>
+<font color="#008000">// 引数：</font><br/>
+<font color="#008000">// 　text - セリフ。</font><br/>
+<font color="#008000">// 　path - 出力先パス。</font><br/>
+<font color="#008000">// 戻り値：</font><br/>
+<font color="#008000">// 　成功した場合はtrue。それ以外の場合はfalse。</font><br/>
+<font color="#008000">// 備考：</font><br/>
+<font color="#008000">// 　出力形式はサンプリングレート48kHz, ビットレート16bit, モノラルです。</font><br/>
+</blockquote>
+<blockquote style='margin:0;border:none;padding:0 10px;'>
+}<br/>
+<br/>
+<font color="#008000">// キャストの感情パラメータマップを表すオブジェクト。</font><br/>
+interface ITalkerComponentArray2<br/>
+{<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 40px;border:none;padding:0 10px;'>
+int Length { get; }<br/>
+<font color="#008000">// 要素数を取得します。</font><br/>
+<br/>
+ITalkerComponent2 At(int index) { get; }<br/>
+<font color="#008000">// 指定したインデックスの要素を取得します。</font><br/>
+<font color="#008000">// 引数：</font><br/>
+<font color="#008000">// 　index - インデックス。</font><br/>
+<font color="#008000">// 戻り値：</font><br/>
+<font color="#008000">// 　要素。</font><br/>
+<br/>
+ITalkerComponent2 ByName(string name) { get; }<br/>
+<font color="#008000">// 指定した名前の要素を取得します。</font><br/>
+<font color="#008000">// 引数：</font><br/>
+<font color="#008000">// 　name - 名前。</font><br/>
+<font color="#008000">// 戻り値：</font><br/>
+<font color="#008000">// 　要素。</font><br/>
+<br/>
+ITalkerComponentArray2 Duplicate();<br/>
+<font color="#008000">// 配列を複製します。</font><br/>
+<font color="#008000">// 戻り値：</font><br/>
+<font color="#008000">// 　複製した配列のインスタンス。</font><br/>
+</blockquote>
+<blockquote style='margin:0;border:none;padding:0 10px;'>
+}<br/>
+<br/>
+<font color="#008000">// 感情パラメータの単位オブジェクト。</font><br/>
+interface ITalkerComponent2<br/>
+{
+</blockquote>
+<blockquote style='margin:0 0 0 40px;border:none;padding:0 10px;'>
+string Id { get; }<br/>
+<font color="#008000">// 識別子を取得します。</font><br/>
+<br/>
+string Name { get; }<br/>
+<font color="#008000">// 感情の名前を取得します。（文字コードはUnicode）</font><br/>
+<br/>
+uint Value { get; set; }<br/>
+<font color="#008000">// 感情の値（0～100）を取得または設定します。</font><br/>
+</blockquote>
+<blockquote style='margin:0;border:none;padding:0 10px;'>
+}<br/>
+<br/>
+<font color="#008000">// 再生状態を表すオブジェクト。</font><br/>
+interface ISpeakingState2<br/>
+{<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 40px;border:none;padding:0 10px;'>
+bool IsCompleted { get; }<br/>
+<font color="#008000">// 再生が完了したかどうかを取得します。</font><br/>
+<font color="#008000">// 完了した場合はtrue。（失敗を含む）それ以外の場合はfalse。</font><br/>
+<br/>
+bool IsSucceeded { get; }<br/>
+<font color="#008000">// 再生が成功したかどうかを取得します。</font><br/>
+<font color="#008000">// 成功した場合はtrue。それ以外の場合はfalse。</font><br/>
+<br/>
+void Wait();<br/>
+<font color="#008000">// 再生終了を待ちます。</font><br/>
+<br/>
+void Wait_2(double timeout);<br/>
+<font color="#008000">// 再生終了を待ちます。</font><br/>
+<font color="#008000">// 引数：</font><br/>
+<font color="#008000">// 　timeout - 最大待機時間。単位は秒。（0未満は無制限）</font><br/>
+</blockquote>
+<blockquote style='margin:0;border:none;padding:0 10px;'>
+}<br/>
+<br/>
+<font color="#008000">// 音素データの配列を表すオブジェクト。</font><br/>
+interface IPhonemeDataArray2<br/>
+{
+</blockquote>
+<blockquote style='margin:0 0 0 40px;border:none;padding:0 10px;'>
+int Length { get; }<br/>
+<font color="#008000">// 要素数を取得します。</font><br/>
+<br/>
+IPhonemeData2 At(int index);<br/>
+<font color="#008000">// 指定したインデックスの要素を取得します。</font><br/>
+<font color="#008000">// 引数：</font><br/>
+<font color="#008000">// 　index - インデックス。</font><br/>
+<font color="#008000">// 戻り値：</font><br/>
+<font color="#008000">// 　要素。</font><br/>
+<br/>
+IPhonemeDataArray2 Duplicate();<br/>
+<font color="#008000">// 配列を複製します。</font><br/>
+<font color="#008000">// 戻り値：</font><br/>
+<font color="#008000">// 　複製した配列のインスタンス。</font><br/>
+</blockquote>
+<blockquote style='margin:0;border:none;padding:0 10px;'>
+}<br/>
+<br/>
+<font color="#008000">// 音素データの単位オブジェクト。</font><br/>
+interface IPhonemeData2<br/>
+{<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 40px;border:none;padding:0 10px;'>
+string Phoneme { get; }<br/>
+<font color="#008000">// 音素を取得します。</font><br/>
+<br/>
+double StartTime { get; }<br/>
+<font color="#008000">// 開始時間を取得します。単位は秒。</font><br/>
+<br/>
+double EndTime { get; }<br/>
+<font color="#008000">// 終了時間を取得します。単位は秒。</font><br/>
+</blockquote>
+<blockquote style='margin:0;border:none;padding:0 10px;'>
+}<br/>
+<br/>
+<font color="#008000">// 文字列の配列を表すオブジェクト。</font><br/>
+interface IStringArray2<br/>
+{<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 40px;border:none;padding:0 10px;'>
+int Length { get; }<br/>
+<font color="#008000">// 要素数を取得します。</font><br/>
+<br/>
+string At(int index);<br/>
+<font color="#008000">// 指定したインデックスの要素を取得します。</font><br/>
+<font color="#008000">// 引数：</font><br/>
+<font color="#008000">// 　index - インデックス</font><br/>
+<font color="#008000">// 戻り値：</font><br/>
+<font color="#008000">// 　要素。</font><br/>
+<br/>
+IStringArray2 Duplicate();<br/>
+<font color="#008000">// 配列を複製します。</font><br/>
+<font color="#008000">// 戻り値：</font><br/>
+<font color="#008000">// 　複製した配列のインスタンス。</font><br/>
+</blockquote>
+<blockquote style='margin:0;border:none;padding:0 10px;'>
+}<br/>
+<br/>
+<font color="#008000">// 【CeVIO AI】制御機能を提供します。</font><br/>
+interface IServiceControl2V40<br/>
+{<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 40px;border:none;padding:0 10px;'>
+string HostVersion { get; }<br/>
+<font color="#008000">// 【CeVIO Creative Studio】のバージョンを取得します。</font><br/>
+<br/>
+string InterfaceVersion { get; }<br/>
+<font color="#008000">// このライブラリのバージョンを取得します。</font><br/>
+<br/>
+static bool IsHostStarted { get; }<br/>
+<font color="#008000">// 【CeVIO Creative Studio】にアクセス可能かどうか取得します。</font><br/>
+<br/>
+int StartHost(bool noWait);<br/>
+<font color="#008000">// 【CeVIO Creative Studio】を起動します。起動済みなら何もしません。</font><br/>
+<font color="#008000">// 引数：</font><br/>
+<font color="#008000">// 　noWait - trueは起動のみ行います。アクセス可能かどうかはIsHostStartedで確認します。</font><br/>
+<font color="#008000">// 　　　　　　falseは起動後に外部からアクセス可能になるまで制御を戻しません。</font><br/>
+<font color="#008000">// 戻り値：</font><br/>
+<font color="#008000">// 　 0：成功。起動済みの場合も含みます。</font><br/>
+<font color="#008000">// 　-1：インストール状態が不明。</font><br/>
+<font color="#008000">// 　-2：実行ファイルが見つからない。</font><br/>
+<font color="#008000">// 　-3：プロセスの起動に失敗。</font><br/>
+<font color="#008000">// 　-4：アプリケーション起動後、エラーにより終了。</font><br/>
+<br/>
+void CloseHost(int mode);<br/>
+<font color="#008000">// 【CeVIO Creative Studio】に終了を要求します。</font><br/>
+<font color="#008000">// 引数：</font><br/>
+<font color="#008000">// 　mode - 処理モード。</font><br/>
+<font color="#008000">// 　 0：【CeVIO AI】が編集中の場合、保存や終了キャンセルが可能。</font><br/>
+</blockquote>
+<blockquote style='margin:0;border:none;padding:0 10px;'>
+}<br/>
+</blockquote>
+</p>
+</div>
+<br/>
+
+<h2>サンプルプログラム</h2>
+<div class="box30" style='width:680px;'>
+<div class="box-title">COM連携サンプル（C++）</div>
+<p>
+<blockquote style='margin:0;border:none;padding:0 10px;'>
+<font color="#008000">// タイプライブラリインポート</font><br/>
+<font color="#008000">// ※タイプライブラリの登録は、【CeVIO AI】インストール時に行われます。</font><br/>
+#import "libid:7E3B8901-0A65-44A0-9A9A-5F9F822D0716" named_guids rename_namespace("CeVIO")<br/>
+<br/>
+int main()<br/>
+{<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 40px;border:none;padding:0 10px;'>
+   <font color="#008000">// COM初期化</font><br/>
+   ::CoInitialize(NULL);<br/>
+<br/>
+   <font color="#008000">// ServiceControlインスタンス生成</font><br/>
+   CeVIO::IServiceControl2V40* pServiceControl;<br/>
+   HRESULT result0 = ::CoCreateInstance(CeVIO::CLSID_ServiceControl2V40,<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 80px;border:none;padding:0 10px;'>
+      NULL,<br/>
+      CLSCTX_INPROC_SERVER,<br/>
+      CeVIO::IID_IServiceControl2V40,<br/>
+      reinterpret_cast<LPVOID*>(&pServiceControl));<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 40px;border:none;padding:0 10px;'>
+   if (FAILED(result0)) {<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 80px;border:none;padding:0 10px;'>
+      <font color="#008000">// 失敗</font><br/>
+      ::CoUninitialize();<br/>
+      return 0;<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 40px;border:none;padding:0 10px;'>
+   }<br/>
+<br/>
+   <font color="#008000">// 【CeVIO AI】起動</font><br/>
+   pServiceControl->StartHost(false);<br/>
+<br/>
+   <font color="#008000">// Talkerインスタンス生成</font><br/>
+   CeVIO::ITalker2V40* pTalker;<br/>
+   HRESULT result1 = ::CoCreateInstance(CeVIO::CLSID_Talker2V40,<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 80px;border:none;padding:0 10px;'>
+      NULL,<br/>
+      CLSCTX_INPROC_SERVER,<br/>
+      CeVIO::IID_ITalker2V40,<br/>
+      reinterpret_cast<LPVOID*>(&pTalker));<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 40px;border:none;padding:0 10px;'>
+   if (FAILED(result1)) {<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 80px;border:none;padding:0 10px;'>
+      <font color="#008000">// 失敗</font><br/>
+      ::CoUninitialize();<br/>
+      return 0;<br/>
+</blockquote>
+<blockquote style='margin:0 0 0 40px;border:none;padding:0 10px;'>
+   }<br/>
+<br/>
+   <font color="#008000">// キャスト設定</font><br/>
+   pTalker->Cast = "さとうささら";<br/>
+<br/>
+   <font color="#008000">// （例）音量設定</font><br/>
+   pTalker->Volume = 100;<br/>
+<br/>
+   <font color="#008000">// （例）抑揚設定</font><br/>
+   pTalker->ToneScale = 100;<br/>
+<br/>
+   <font color="#008000">// （例）再生</font><br/>
+   CeVIO::ISpeakingState2Ptr pState = pTalker->Speak("こんにちは");<br/>
+   pState->Wait();<br/>
+<br/>
+   <font color="#008000">// （例）音素データ取得</font><br/>
+   CeVIO::IPhonemeDataArray2Ptr pPhonemes = pTalker->GetPhonemes("はじめまして");<br/>
+<br/>
+   <font color="#008000">// Talker解放</font><br/>
+   pTalker->Release();<br/>
+<br/>
+   <font color="#008000">// 【CeVIO AI】終了</font><br/>
+   pServiceControl->CloseHost(0);<br/>
+<br/>
+   <font color="#008000">// ServiceControl解放</font><br/>
+   pServiceControl->Release();<br/>
+<br/>
+   <font color="#008000">// COM使用終了</font><br/>
+   ::CoUninitialize();<br/>
+<br/>
+   return 0;<br/>
+</blockquote>
+<blockquote style='margin:0;border:none;padding:0 10px;'>
+}<br/>
+</p>
+</div>
+<div><a href="https://cevio.jp/storage/cevio_ai/CeVIO_AI_ComTest(1.1.0).zip" target="_blank">CeVIO_AI_ComTest(1.1.0).zip</a></div>
+※上記のサンプルプロジェクトです。解凍後、Visual Studio 2019以降でソリューションを読み込むと実行できます。<br/>
+<br/>
+
+<div class="box30" style='width:680px;'>
+<div class="box-title">COM連携サンプル（VBScript）</div>
+<p>
+Dim service<br/>
+Set service = CreateObject("CeVIO.Talk.RemoteService2.ServiceControl2V40")<br/>
+service.StartHost(false)<br/>
+<br/>
+Dim talker<br/>
+Set talker = CreateObject("CeVIO.Talk.RemoteService2.Talker2V40")<br/>
+<br/>
+talker.Cast = "さとうささら"<br/>
+talker.Components.ByName("普通").Value = 50<br/>
+talker.Components.ByName("元気").Value = 50<br/>
+<br/>
+Dim state<br/>
+Set state = talker.Speak("さとうささらです。")<br/>
+state.Wait<br/>
+<br/>
+WScript.Sleep 1000<br/>
+<br/>
+talker.ToneScale = 80<br/>
+Set state = talker.Speak("スクリプトからもしゃべれます。")<br/>
+state.Wait<br/>
+<br/>
+service.CloseHost(0)
+</p>
+</div>
+
+<div><a href="https://cevio.jp/storage/cevio_ai/CeVIO_AI_VbsTest(1.0.1).zip" target="_blank">CeVIO_AI_VbsTest(1.0.1).zip</a></div>
+※上記のサンプルスクリプトです。解凍後、Windowsのコマンドプロンプトから実行できます。<br/>
+<br/>
+<br/>
+※COMの仕様や開発方法については、MSDN等の関連ドキュメントをご参照ください。<br/>
+</div>
+</div>
+   <!-- ▲コンテンツ要素▲ -->
+  </div>
+  </main>
+    
+</body>
+
+ <!-- ▼フッター▼ -->
+  <div class="footer">
+ <p>Copyright © CeVIO All rights reserved.</p>
+</div>
+ <!-- ▲フッター▲ -->

@@ -1,4 +1,6 @@
-beautifulsoup4>=4.11.1
-markdownify>=0.11.6
-Requests>=2.31.0
+beautifulsoup4>=4.12,<5
+markdownify>=1.2,<2
+requests>=2.31,<3
 lxml>=4.9.3
+Pillow>=10
+markdown-it-py>=3,<5

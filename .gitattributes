@@ -1,0 +1,2 @@
+docs/raw/** -text
+docs/**/*.md text eol=lf
